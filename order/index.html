@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pickup order · Bean There</title>
+<meta name="description" content="Choose your coffee and drinks, pick a pickup time, and collect at the Bean There counter in Lekki, Lagos.">
+<meta name="theme-color" content="#f5ecdc">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&amp;family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..700,0..100,0..1&amp;family=Nunito+Sans:wght@400;600;700;800;900&amp;display=swap">
+<link rel="stylesheet" href="/styles.css">
+<script src="/script.js" defer></script>
+</head>
+<body>
+<!-- include: header -->
+<main id="main">
+  <section class="page-head" aria-labelledby="order-title">
+    <div class="wrap page-head-grid">
+      <div>
+        <p class="eyebrow">Order for pickup</p>
+        <h1 id="order-title">Your pickup order</h1>
+        <p class="lead">Choose your coffee and drinks, pick a time, and we'll have them ready at the counter. You pay when you collect.</p>
+      </div>
+      <p class="page-head-note"><span class="hand">ready in about [15] minutes</span></p>
+    </div>
+  </section>
+
+  <form class="wrap order-grid" data-linkify-form="Pickup order" data-order data-currency="₦">
+    <section class="card cart-card" aria-labelledby="cart-title">
+      <h2 id="cart-title">Basket</h2>
+      <p class="card-sub" data-item-count>Nothing here yet</p>
+      <div class="order-tabs" role="group" aria-label="Menu sections" data-tabs hidden>
+        <button type="button" data-tab="order-coffee" aria-pressed="false">Coffee</button>
+        <button type="button" data-tab="order-drinks" aria-pressed="false">Cold drinks &amp; tea</button>
+      </div>
+      <fieldset class="order-group" id="order-coffee" data-group>
+        <legend>Coffee</legend>
+        <ul class="cart-list">
+          <li class="cart-row">
+            <div class="cart-name"><label for="espresso">Espresso</label><span class="cart-each">₦[price] each</span></div>
+            <div class="qty"><button type="button" data-step="-1" aria-label="One less Espresso">−</button><input id="espresso" name="espresso" type="number" min="0" max="20" inputmode="numeric" placeholder="0" data-price="0"><button type="button" data-step="1" aria-label="One more Espresso">+</button></div>
+            <span class="line-total" data-line>₦0.00</span>
+          </li>
+          <li class="cart-row">
+            <div class="cart-name"><label for="americano">Americano</label><span class="cart-each">₦[price] each</span></div>
+            <div class="qty"><button type="button" data-step="-1" aria-label="One less Americano">−</button><input id="americano" name="americano" type="number" min="0" max="20" inputmode="numeric" placeholder="0" data-price="0"><button type="button" data-step="1" aria-label="One more Americano">+</button></div>
+            <span class="line-total" data-line>₦0.00</span>
+          </li>
+          <li class="cart-row">
+            <div class="cart-name"><label for="flat-white">Flat white</label><span class="cart-each">₦[price] each</span></div>
+            <div class="qty"><button type="button" data-step="-1" aria-label="One less Flat white">−</button><input id="flat-white" name="flat-white" type="number" min="0" max="20" inputmode="numeric" placeholder="0" data-price="0"><button type="button" data-step="1" aria-label="One more Flat white">+</button></div>
+            <span class="line-total" data-line>₦0.00</span>
+          </li>
+          <li class="cart-row">
+            <div class="cart-name"><label for="cappuccino">Cappuccino</label><span class="cart-each">₦[price] each</span></div>
+            <div class="qty"><button type="button" data-step="-1" aria-label="One less Cappuccino">−</button><input id="cappuccino" name="cappuccino" type="number" min="0" max="20" inputmode="numeric" placeholder="0" data-price="0"><button type="button" data-step="1" aria-label="One more Cappuccino">+</button></div>
+            <span class="line-total" data-line>₦0.00</span>
+          </li>
+          <li class="cart-row">
+            <div class="cart-name"><label for="latte">Latte</label><span class="cart-each">₦[price] each</span></div>
+            <div class="qty"><button type="button" data-step="-1" aria-label="One less Latte">−</button><input id="latte" name="latte" type="number" min="0" max="20" inputmode="numeric" placeholder="0" data-price="0"><button type="button" data-step="1" aria-label="One more Latte">+</button></div>
+            <span class="line-total" data-line>₦0.00</span>
+          </li>
+          <li class="cart-row">
+            <div class="cart-name"><label for="mocha">Mocha</label><span class="cart-each">₦[price] each</span></div>
+            <div class="qty"><button type="button" data-step="-1" aria-label="One less Mocha">−</button><input id="mocha" name="mocha" type="number" min="0" max="20" inputmode="numeric" placeholder="0" data-price="0"><button type="button" data-step="1" aria-label="One more Mocha">+</button></div>
+            <span class="line-total" data-line>₦0.00</span>
+          </li>
+        </ul>
+      </fieldset>
+      <fieldset class="order-group" id="order-drinks" data-group>
+        <legend>Cold drinks &amp; tea</legend>
+        <ul class="cart-list">
+          <li class="cart-row">
+            <div class="cart-name"><label for="cold-brew">Cold brew</label><span class="cart-each">₦[price] each</span></div>
+            <div class="qty"><button type="button" data-step="-1" aria-label="One less Cold brew">−</button><input id="cold-brew" name="cold-brew" type="number" min="0" max="20" inputmode="numeric" placeholder="0" data-price="0"><button type="button" data-step="1" aria-label="One more Cold brew">+</button></div>
+            <span class="line-total" data-line>₦0.00</span>
+          </li>
+          <li class="cart-row">
+            <div class="cart-name"><label for="iced-caramel-latte">Iced caramel latte</label><span class="cart-each">₦[price] each</span></div>
+            <div class="qty"><button type="button" data-step="-1" aria-label="One less Iced caramel latte">−</button><input id="iced-caramel-latte" name="iced-caramel-latte" type="number" min="0" max="20" inputmode="numeric" placeholder="0" data-price="0"><button type="button" data-step="1" aria-label="One more Iced caramel latte">+</button></div>
+            <span class="line-total" data-line>₦0.00</span>
+          </li>
+          <li class="cart-row">
+            <div class="cart-name"><label for="chai-latte">Chai latte</label><span class="cart-each">₦[price] each</span></div>
+            <div class="qty"><button type="button" data-step="-1" aria-label="One less Chai latte">−</button><input id="chai-latte" name="chai-latte" type="number" min="0" max="20" inputmode="numeric" placeholder="0" data-price="0"><button type="button" data-step="1" aria-label="One more Chai latte">+</button></div>
+            <span class="line-total" data-line>₦0.00</span>
+          </li>
+          <li class="cart-row">
+            <div class="cart-name"><label for="chilled-zobo">Chilled zobo</label><span class="cart-each">₦[price] each</span></div>
+            <div class="qty"><button type="button" data-step="-1" aria-label="One less Chilled zobo">−</button><input id="chilled-zobo" name="chilled-zobo" type="number" min="0" max="20" inputmode="numeric" placeholder="0" data-price="0"><button type="button" data-step="1" aria-label="One more Chilled zobo">+</button></div>
+            <span class="line-total" data-line>₦0.00</span>
+          </li>
+          <li class="cart-row">
+            <div class="cart-name"><label for="orange-juice">Fresh orange juice</label><span class="cart-each">₦[price] each</span></div>
+            <div class="qty"><button type="button" data-step="-1" aria-label="One less Fresh orange juice">−</button><input id="orange-juice" name="orange-juice" type="number" min="0" max="20" inputmode="numeric" placeholder="0" data-price="0"><button type="button" data-step="1" aria-label="One more Fresh orange juice">+</button></div>
+            <span class="line-total" data-line>₦0.00</span>
+          </li>
+          <li class="cart-row">
+            <div class="cart-name"><label for="hot-chocolate">Hot chocolate</label><span class="cart-each">₦[price] each</span></div>
+            <div class="qty"><button type="button" data-step="-1" aria-label="One less Hot chocolate">−</button><input id="hot-chocolate" name="hot-chocolate" type="number" min="0" max="20" inputmode="numeric" placeholder="0" data-price="0"><button type="button" data-step="1" aria-label="One more Hot chocolate">+</button></div>
+            <span class="line-total" data-line>₦0.00</span>
+          </li>
+        </ul>
+      </fieldset>
+      <dl class="totals">
+        <div><dt>Items</dt><dd data-subtotal>₦0.00</dd></div>
+        <div><dt>Pickup</dt><dd>Free</dd></div>
+        <div class="grand"><dt>Total to pay at pickup</dt><dd data-total>₦0.00</dd></div>
+      </dl>
+      <p class="order-summary" data-summary>Nothing chosen yet: use the + buttons to add something.</p>
+      <input type="hidden" name="total" aria-label="Total to pay at pickup" data-total-field>
+
+      <div class="addons">
+        <h3>Something for the walk?</h3>
+        <div class="addon-list">
+          <div class="addon">
+            <strong>Cold brew</strong><span>₦[price]</span>
+            <button class="add-btn" type="button" data-add-item="cold-brew" aria-label="Add Cold brew to order"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#cc-plus"/></svg><span class="add-label">Add</span></button>
+          </div>
+          <div class="addon">
+            <strong>Chai latte</strong><span>₦[price]</span>
+            <button class="add-btn" type="button" data-add-item="chai-latte" aria-label="Add Chai latte to order"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#cc-plus"/></svg><span class="add-label">Add</span></button>
+          </div>
+          <div class="addon">
+            <strong>Fresh orange juice</strong><span>₦[price]</span>
+            <button class="add-btn" type="button" data-add-item="orange-juice" aria-label="Add Fresh orange juice to order"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#cc-plus"/></svg><span class="add-label">Add</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card checkout-card" aria-labelledby="pickup-title">
+      <h2 id="pickup-title">Pickup details</h2>
+      <p class="card-sub">We'll call if anything's sold out.</p>
+      <div class="pickup-info">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+        <p><strong>Bean There counter, [Street address], Lekki.</strong> [Directions to the counter, such as the nearest junction or landmark].</p>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="pickup-name">Name for the order</label>
+          <input id="pickup-name" name="name" type="text" autocomplete="name" required placeholder="Your name">
+        </div>
+        <div class="field">
+          <label for="pickup-phone">Phone</label>
+          <input id="pickup-phone" name="phone" type="tel" autocomplete="tel" required placeholder="Your phone number">
+        </div>
+      </div>
+      <div class="field">
+        <label for="pickup-time">Pickup time</label>
+        <select id="pickup-time" name="time">
+          <option>As soon as possible</option>
+          <option>In 15 minutes</option>
+          <option>In 30 minutes</option>
+          <option>In 45 minutes</option>
+          <option>In 1 hour</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="pickup-notes">Notes <span class="hint">(optional)</span></label>
+        <textarea id="pickup-notes" name="notes" placeholder="Oat milk in the flat white, extra hot…"></textarea>
+      </div>
+      <button class="btn btn-primary" type="submit" data-order-submit>Place pickup order</button>
+      <p class="form-status" data-linkify-form-status></p>
+      <p class="pay-note">Pay when you collect. No account needed.</p>
+    </section>
+  </form>
+</main>
+<!-- include: footer -->
+</body>
+</html>
